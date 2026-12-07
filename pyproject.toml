@@ -1,0 +1,24 @@
+[project]
+name = "ait-muggingface-agent"
+version = "0.1.0"
+description = "AIT's winning agent for AIM Hackathon 5 (MuggingFace incident): code computes, the model routes"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "openai>=1.55",
+    "openpyxl>=3.1.5",
+    "pillow>=13.0.0",
+    "pydantic>=2.6",
+    "pypdf>=6.20.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+# scengen (scenario generator) and the figure script; not installed in the container (uv sync --no-dev)
+dev = [
+    "reportlab>=4",
+]
+
+[tool.uv]
+package = false

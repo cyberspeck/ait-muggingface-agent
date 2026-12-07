@@ -1,0 +1,14 @@
+# Never in the image: secrets, local environments, run outputs, caches, dev-only tools and docs.
+**/.env*
+!.env.example
+.venv
+runs
+.cache
+.git
+.superpowers
+**/__pycache__
+scengen
+tools_dev
+docs
+BASELINE.md
+blog
